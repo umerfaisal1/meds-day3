@@ -8,7 +8,7 @@ module program_counter_basic #(
     output logic [WIDTH-1:0]   pc        // Current program counter
 );
     
-    logic [WIDTH-1:0] pc_next;
+    logic [WIDTH-2:0] pc_next;
     
     // Next state logic (increment by 4 for 32-bit instructions)
     assign pc_next = pc + 4;
